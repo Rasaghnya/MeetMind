@@ -1,0 +1,6 @@
+{
+  "name": "MeetMind – Intelligent Meeting Conversation Analyzer",
+  "description": "Evidence-backed meeting conversation analysis, explicit decision tracking, action-item extraction, human review workflows, and evaluation metrics powered by Groq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
