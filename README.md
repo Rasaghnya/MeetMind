@@ -2,17 +2,21 @@
 
 MeetMind is an evidence-backed meeting intelligence application that converts transcripts and recordings into structured, reviewable insights. It uses Groq for AI analysis and transcription, SQLite for local persistence, Express for the API, and React with TypeScript for the interface.
 
+##liveDemo : meetmind-229h.onrender.com
+
 ## Features
 
 - Paste a meeting transcript or upload TXT, Markdown, PDF, DOCX, or audio files.
 - Transcribe MP3, WAV, M4A, OGG, WebM, FLAC, and AAC recordings with Groq Whisper.
-- Extract:
+- Extract:Rasaghnya
+MeetMind
+
+  - Risks
   - Executive summaries
   - Discussion topics
   - Decisions
   - Action items
   - Unresolved points
-  - Risks
   - Follow-up questions
 - Distinguish explicit, inferred, AI-suggested, and unresolved findings.
 - Link decisions and tasks to exact transcript evidence.
