@@ -2,8 +2,8 @@
 
 MeetMind is an evidence-backed meeting intelligence application that converts transcripts and recordings into structured, reviewable insights. It uses Groq for AI analysis and transcription, SQLite for local persistence, Express for the API, and React with TypeScript for the interface.
 
-##liveDemo : meetmind-229h.onrender.com
-##liveDemo : https://meetmind-229h.onrender.com
+
+##liveDemo : [https://meetmind-229h.onrender.com](https://meetmind-229h.onrender.com)
 
 ## Features
 
